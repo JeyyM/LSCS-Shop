@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Global reset and base styles */
+html {
+  font-size: 62.5%; /* 1rem = 10px */
+}
+
+body {
+  font-size: 1.6rem; /* 16px default */
+  line-height: 1.5;
+  background-color:#E5E5E5;
+}
+
+/* USED AI, for text clamping */
+/* Line clamp utility for product titles */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+
+button, select {
+  cursor: pointer;
+}
